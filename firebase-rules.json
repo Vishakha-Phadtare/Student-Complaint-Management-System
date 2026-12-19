@@ -1,0 +1,15 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": true,
+    "complaints": {
+      ".indexOn": ["user_id", "status", "created_at"]
+    },
+    "profiles": {
+      ".indexOn": ["email", "role"]
+    },
+    "departments": {
+      ".indexOn": ["name"]
+    }
+  }
+}
